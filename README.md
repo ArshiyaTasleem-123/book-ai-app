@@ -26,3 +26,8 @@ A Flask web app that answers book-related queries and provides smart recommendat
 - What is Atomic Habits about?
 - Suggest a book about money
 - Recommend a book
+  
+## Screenshots
+![Home](Screenshot(34).png)
+![Q&A](Screenshot(35).png)
+![Recommendation](Screenshot(36).png)
